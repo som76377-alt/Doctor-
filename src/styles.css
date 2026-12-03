@@ -1,4 +1,3 @@
-@import url(''); /* Deliberately no remote font dependency; use system/editorial fallbacks. */
 :root{color-scheme:dark;--ink:#f4eee2;--muted:#b7ad9d;--night:#171713;--wine:#6f263c;--rose:#d8a4a4;--gold:#c9a76a;--paper:#f1e7d7;--ease:cubic-bezier(.2,.72,.18,1)}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;background:var(--night)}
