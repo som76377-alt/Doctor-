@@ -1,46 +1,59 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="theme-color" content="#171713" />
-    <meta name="description" content="A little world made with love." />
-    <title>A Letter, Just for You</title>
-  </head>
-  <body>
-    <main id="app" class="experience">
-      <section class="opening" aria-labelledby="opening-title">
-        <div class="grain" aria-hidden="true"></div>
-        <p class="eyebrow">A SMALL THING, MADE WITH CARE</p>
-        <div class="envelope-wrap">
-          <button class="envelope" id="open-letter" type="button" aria-label="Open the letter">
-            <span class="envelope-shadow"></span>
-            <span class="envelope-back"></span>
-            <span class="letter" aria-hidden="true">
-              <span class="letter-rule"></span>
-              <span class="letter-script">for you</span>
-              <span class="letter-small">WITH ALL MY HEART</span>
-            </span>
-            <span class="envelope-front"></span>
-            <span class="envelope-flap"></span>
-            <span class="wax-seal" aria-hidden="true">♡</span>
-          </button>
-        </div>
-        <h1 id="opening-title">There’s something<br /><em>I wanted you to know.</em></h1>
-        <p class="opening-note">Take a breath. This is yours.</p>
-        <button class="text-button" id="begin" type="button">OPEN MY LETTER <span aria-hidden="true">↗</span></button>
-      </section>
-      <section class="letter-content" id="letter" aria-hidden="true">
-        <p class="eyebrow">A NOTE FROM MY HEART</p>
-        <h2>To my <em>favorite person.</em></h2>
-        <div class="letter-copy">
-          <p class="dropcap">Some feelings are too important to rush past in an ordinary day.</p>
-          <p>This is a beautiful little beginning. The real letter—your shared memories, the small things you notice, and the promises you genuinely mean—will be written with your own words.</p>
-          <p class="signature">Always, <span>♡</span></p>
-        </div>
-        <button class="text-button" id="replay" type="button">READ IT AGAIN ↺</button>
-      </section>
-    </main>
-    <script type="module" src="/src/main.js"></script>
-  </body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#070811">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="A little love letter beneath a sky full of fireworks.">
+  <title>For My Favourite Person</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="fireworks.js" defer></script>
+</head>
+<body>
+  <canvas id="sky" aria-hidden="true"></canvas>
+
+  <main id="ui-layer">
+    <section class="letter-card" aria-labelledby="letter-title">
+      <p class="eyebrow">A LITTLE SOMETHING FOR YOU</p>
+
+      <div class="star-mark" aria-hidden="true">✦</div>
+
+      <h1 id="letter-title">To my favourite person<span aria-hidden="true">♡</span></h1>
+
+      <p class="intro">
+        In a sky full of beautiful things, you will always be my favourite.
+      </p>
+
+      <div class="divider" aria-hidden="true">
+        <span></span><span class="divider-heart">♥</span><span></span>
+      </div>
+
+      <p class="letter-copy">
+        You make the ordinary feel special, the little moments feel golden,
+        and every day feel a little more like home. I would choose you,
+        in every lifetime and every version of our story.
+      </p>
+
+      <p class="sign-off">All my love, always <span aria-hidden="true">♡</span></p>
+
+      <button class="celebrate-button" id="celebrate-button" type="button">
+        <span>Celebrate us</span>
+        <span class="button-sparkle" aria-hidden="true">✧</span>
+      </button>
+
+      <p class="sky-hint">Tap anywhere beyond this letter to make the sky bloom</p>
+    </section>
+  </main>
+
+  <script>
+    const celebrateButton = document.getElementById('celebrate-button');
+
+    celebrateButton.addEventListener('click', () => {
+      const x = window.innerWidth * 0.5;
+      const y = window.innerHeight * 0.25;
+      window.launchFirework?.(x, y, 'kamuro');
+    });
+  </script>
+</body>
 </html>
